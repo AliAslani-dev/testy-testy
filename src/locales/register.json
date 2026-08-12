@@ -1,0 +1,332 @@
+{
+    "main_title": {
+        "Fa": "ثبت فروشگاه / بنکداری",
+        "En": "Register Shop / Wholesaling Business",
+        "Tu": "Mağaza / Toptancılık Kaydı"
+    },
+    "zarhub": {
+        "Fa": "زرهاب",
+        "En": "Jewel AI",
+        "Tu": "Jewel AI"
+    },
+    "zarhub_description": {
+        "Fa": "پل ارتباطی هوشمند بین بنکداران و ویترین‌داران طلا",
+        "En": "The smart bridge between gold wholesalers and gallery owners",
+        "Tu": "Altın toptancıları ve galeri sahipleri arasında kurulan akıllı köprü"
+    },
+    "national_code": {
+        "Fa": "کد ملی",
+        "En": "National ID Code",
+        "Tu": "T.C. Kimlik No / Ulusal Kod"
+    },
+    "birth_date": {
+        "Fa": "تاریخ تولد",
+        "En": "Date of Birth",
+        "Tu": "Doğum Tarihi"
+    },
+    "mobile": {
+        "Fa": "شماره تماس",
+        "En": "Contact Number",
+        "Tu": "İletişim Numarası"
+    },
+    "none_button": {
+        "Fa": "دریافت کد",
+        "En": "Get Code",
+        "Tu": "Kod Al"
+    },
+    "login_button": {
+        "Fa": "دریافت کد",
+        "En": "Get Code",
+        "Tu": "Kod Al"
+    },
+    "register_button": {
+        "Fa": "بررسی کد",
+        "En": "Verify Code",
+        "Tu": "Kodu Doğrula"
+    },
+    "user_status_error_notification": {
+        "Fa": "مشکلی پیش آمده است.",
+        "En": "Something went wrong.",
+        "Tu": "Bir sorun oluştu."
+    },
+    "login_admin_button": {
+        "Fa": "ورود به پنل",
+        "En": "Login to Panel",
+        "Tu": "Panele Giriş Yap"
+    },
+    "user_had_registered": {
+        "Fa": "شما قبلاً با این شماره تماس و کدملی در زرهاب ثبت‌نام کرده‌اید و امکان ورود به پنل فروشگاهتان برای شما فراهم است.",
+        "En": "You have already registered with this number and National ID on Jewel AI. You can now log in to your shop panel.",
+        "Tu": "Bu numara ve kimlik numarası ile Jewel AI'ya daha önce kayıt oldunuz. Mağaza panelinize giriş yapabilirsiniz."
+    },
+    "validate_user_error_notification": {
+        "Fa": "مشکلی پیش آمده است.",
+        "En": "An error occurred.",
+        "Tu": "Bir hata oluştu."
+    },
+    "try_again_in": {
+        "Fa": "ارسال مجدد در",
+        "En": "Resend in",
+        "Tu": "Tekrar gönderim süresi"
+    },
+    "try_again_otp": {
+        "Fa": "ارسال مجدد کد",
+        "En": "Resend Code",
+        "Tu": "Kodu Tekrar Gönder"
+    },
+    "otp_resent_success": {
+        "Fa": "کد مجددا ارسال شد.",
+        "En": "Code resent successfully.",
+        "Tu": "Kod başarıyla tekrar gönderildi."
+    },
+    "otp_resent_error": {
+        "Fa": "مشکلی پیش آمده است.",
+        "En": "Something went wrong.",
+        "Tu": "Bir sorun oluştu."
+    },
+    "user_status_pre_code_is_valid_notification": {
+        "Fa": "کد قبلی هنوز معتبر است.",
+        "En": "The previous code is still valid.",
+        "Tu": "Önceki kod hala geçerli."
+    },
+    "complete_info_error": {
+        "Fa": "خطا در ثبت اطلاعات",
+        "En": "Error in information registration",
+        "Tu": "Bilgi kaydı hatası"
+    },
+    "name": {
+        "Fa": "نام مجموعه",
+        "En": "Organization Name",
+        "Tu": "Kuruluş Adı"
+    },
+    "seller_mobile": {
+        "Fa": "شماره تماس فروشنده",
+        "En": "Seller Contact Number",
+        "Tu": "Satıcı İletişim Numarası"
+    },
+    "seller_full_name": {
+        "Fa": "نام فروشنده",
+        "En": "Seller Full Name",
+        "Tu": "Satıcı Ad Soyad"
+    },
+    "provider": {
+        "Fa": "بنکدار",
+        "En": "Wholesaler",
+        "Tu": "Toptancı"
+    },
+    "admin": {
+        "Fa": "ادمین",
+        "En": "Admin",
+        "Tu": "Yönetici"
+    },
+    "full_name": {
+        "Fa": "نام مغازه‌دار",
+        "En": "Shopkeeper Name",
+        "Tu": "Mağazacı Adı"
+    },
+    "referer_name": {
+        "Fa": "نام معرف",
+        "En": "Referrer Name",
+        "Tu": "Referans Adı"
+    },
+    "address": {
+        "Fa": "آدرس",
+        "En": "Address",
+        "Tu": "Adres"
+    },
+    "city": {
+        "Fa": "شهر",
+        "En": "City",
+        "Tu": "Şehir"
+    },
+    "province": {
+        "Fa": "شهرستان",
+        "En": "County/District",
+        "Tu": "İlçe"
+    },
+    "description": {
+        "Fa": "توضیحات بنکداری",
+        "En": "Wholesaling Description",
+        "Tu": "Toptancılık Açıklaması"
+    },
+    "showcase": {
+        "Fa": "عکس ویترین بنکداری",
+        "En": "Wholesaling Showcase Photo",
+        "Tu": "Toptancılık Vitrin Fotoğrafı"
+    },
+    "logo": {
+        "Fa": "لوگو",
+        "En": "Logo",
+        "Tu": "Logo"
+    },
+    "signed_contract": {
+        "Fa": "قرارداد امضاشده",
+        "En": "Signed Contract",
+        "Tu": "İmzalı Sözleşme"
+    },
+    "business_license": {
+        "Fa": "دارای جواز کسب",
+        "En": "Business License Holder",
+        "Tu": "İşletme Ruhsatı Mevcut"
+    },
+    "posting_by_user": {
+        "Fa": "ارسال توسط بنکداری",
+        "En": "Shipping by Wholesaler",
+        "Tu": "Toptancı Tarafından Gönderim"
+    },
+    "yes": {
+        "Fa": "بله",
+        "En": "Yes",
+        "Tu": "Evet"
+    },
+    "no": {
+        "Fa": "خیر",
+        "En": "No",
+        "Tu": "Hayır"
+    },
+    "business_license_image": {
+        "Fa": "جواز کسب",
+        "En": "Business License Image",
+        "Tu": "İşletme Ruhsatı"
+    },
+    "domain": {
+        "Fa": "دامنه",
+        "En": "Domain",
+        "Tu": "Alan Adı"
+    },
+    "domain_duplicate_error": {
+        "Fa": "این دامنه قبلاً ثبت شده است.",
+        "En": "This domain has already been registered.",
+        "Tu": "Bu alan adı zaten kayıtlı."
+    },
+    "domain_checking": {
+        "Fa": "در حال بررسی دامنه...",
+        "En": "Checking domain...",
+        "Tu": "Alan adı kontrol ediliyor..."
+    },
+    "domain_available": {
+        "Fa": "دامنه قابل استفاده است.",
+        "En": "Domain is available.",
+        "Tu": "Alan adı kullanılabilir."
+    },
+    "domain_check_failed_notification": {
+        "Fa": "خطایی در بررسی دامنه رخ داده است. لطفاً دوباره تلاش کنید.",
+        "En": "Error checking domain. Please try again.",
+        "Tu": "Alan adı kontrolünde hata oluştu. Lütfen tekrar deneyin."
+    },
+    "next_step_button": {
+        "Fa": "مرحله بعد",
+        "En": "Next Step",
+        "Tu": "Sonraki Adım"
+    },
+    "contract_title": {
+        "Fa": "قرارداد همکاری",
+        "En": "Partnership Contract",
+        "Tu": "İş Birliği Sözleşmesi"
+    },
+    "contract_description": {
+        "Fa": "لطفاً متن قرارداد زیر را به دقت مطالعه و تایید نمایید.",
+        "En": "Please read and confirm the following contract text carefully.",
+        "Tu": "Lütfen aşağıdaki sözleşme metnini dikkatlice okuyup onaylayın."
+    },
+    "contract_accept_label": {
+        "Fa": "متن قرارداد را مطالعه کرده و می‌پذیرم.",
+        "En": "I have read and accept the terms of the contract.",
+        "Tu": "Sözleşme metnini okudum ve kabul ediyorum."
+    },
+    "contract_pdf_not_supported": {
+        "Fa": "نمایشگر PDF در دستگاه شما پشتیبانی نمی‌شود.",
+        "En": "PDF viewer is not supported on your device.",
+        "Tu": "Cihazınızda PDF görüntüleyici desteklenmiyor."
+    },
+    "contract_download": {
+        "Fa": "دانلود فایل قرارداد",
+        "En": "Download Contract File",
+        "Tu": "Sözleşme Dosyasını İndir"
+    },
+    "signed_contract_error": {
+        "Fa": "مشکلی پیش آمده است.",
+        "En": "An error occurred.",
+        "Tu": "Bir sorun oluştu."
+    },
+    "contract_error": {
+        "Fa": "خطا در ثبت قرارداد",
+        "En": "Error in contract registration",
+        "Tu": "Sözleşme kaydında hata"
+    },
+    "set_domain_error_notification": {
+        "Fa": "مشکلی پیش آمده است.",
+        "En": "Something went wrong.",
+        "Tu": "Bir sorun oluştu."
+    },
+    "set_domain_button": {
+        "Fa": "بررسی و ثبت دامنه",
+        "En": "Verify and Register Domain",
+        "Tu": "Alan Adını Kontrol Et ve Kaydet"
+    },
+    "register_success": {
+        "Fa": "ثبت نام با موفقیت انجام شد",
+        "En": "Registration completed successfully",
+        "Tu": "Kayıt başarıyla tamamlandı"
+    },
+    "domain_error": {
+        "Fa": "خطا در ثبت دامنه",
+        "En": "Error in domain registration",
+        "Tu": "Alan adı kaydında hata"
+    },
+    "domain_hint": {
+        "Fa": "فقط حروف انگلیسی و اعداد مجاز است",
+        "En": "Only English letters and numbers are allowed",
+        "Tu": "Sadece İngilizce harfler ve rakamlar kullanılabilir"
+    },
+    "domain_title": {
+        "Fa": "انتخاب آدرس اختصاصی",
+        "En": "Select Custom Domain",
+        "Tu": "Özel Alan Adı Seçimi"
+    },
+    "domain_description": {
+        "Fa": "نام دامنه دلخواه خود را برای فروشگاه وارد کنید.",
+        "En": "Enter your desired domain name for the store.",
+        "Tu": "Mağaza için istediğiniz alan adını girin."
+    },
+    "domain_label": {
+        "Fa": "آدرس دامنه",
+        "En": "Domain Address",
+        "Tu": "Alan Adı Adresi"
+    },
+    "finish_button": {
+        "Fa": "تکمیل ثبت نام",
+        "En": "Complete Registration",
+        "Tu": "Kaydı Tamamla"
+    },
+    "register_completed": {
+        "Fa": "ثبت نام با موفقیت انجام شد",
+        "En": "Registration completed successfully",
+        "Tu": "Kayıt başarıyla tamamlandı"
+    },
+    "register_save_info_warning": {
+        "Fa": "لطفاً اطلاعات ورود زیر را ذخیره نمایید.",
+        "En": "Please save the following login information.",
+        "Tu": "Lütfen aşağıdaki giriş bilgilerini kaydedin."
+    },
+    "register_credentials_title": {
+        "Fa": "اطلاعات ورود به پنل مدیریت",
+        "En": "Admin Panel Login Credentials",
+        "Tu": "Yönetim Paneli Giriş Bilgileri"
+    },
+    "email": {
+        "Fa": "ایمیل",
+        "En": "Email",
+        "Tu": "E-posta"
+    },
+    "password": {
+        "Fa": "رمز عبور",
+        "En": "Password",
+        "Tu": "Şifre"
+    },
+    "auth_error_message": {
+        "Fa": "مهلت اعتبار کد به پایان رسیده است. اطلاعات شما ذخیره شده و برای ادامه، لطفاً کد تأیید جدید درخواست کنید.",
+        "En": "The code validity period has expired. Your information is saved; please request a new verification code to continue.",
+        "Tu": "Kodun geçerlilik süresi doldu. Bilgileriniz kaydedildi; devam etmek için lütfen yeni bir doğrulama kodu talep edin."
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "address": {
+        "Fa": "آدرس: ",
+        "En": "Address: ",
+        "Tu": "Adres: "
+    },
+    "address_value": {
+        "Fa": "تهران، میدان ولیعصر، خیابان کریم‌خان زند، بعد از تقاطع حافظ، بین عضدی و نجات‌الهی، پلاک ۲۴۴",
+        "En": "No. 244, between Azodi and Nejatollahi, after Hafez intersection, Karim Khan Zand St., Vali-e-Asr Sq., Tehran",
+        "Tu": "No. 244, Azodi ve Nejatollahi arası, Hafez kavşağından sonra, Karim Khan Zand Cd., Vali-e-Asr Meydanı, Tahran"
+    },
+    "phone": {
+        "Fa": "شماره تماس: ",
+        "En": "Contact Number: ",
+        "Tu": "İletişim Numarası: "
+    },
+    "phone_value": {
+        "Fa": "۰۲۱-۸۸۹۰۳۵۹۴",
+        "En": "+98 21 88903594",
+        "Tu": "+98 21 88903594"
+    },
+    "access": {
+        "Fa": "دسترسی‌‌ها",
+        "En": "Quick Access",
+        "Tu": "Hızlı Erişim"
+    },
+    "footer_copyright": {
+        "Fa": "کلیه حقوق این سایت متعلق به شرکت زرهاب است.",
+        "En": "All rights reserved for Jewel AI.",
+        "Tu": "Bu sitenin tüm hakları Jewel AI şirketine aittir."
+    },
+    "why_zarhub": {
+        "Fa": "چرا زرهاب؟",
+        "En": "Why Jewel AI?",
+        "Tu": "Neden Jewel AI?"
+    },
+    "zarhub_description": {
+        "Fa": "ما بازار یا فروشگاه نیستیم، زیرساختی هستیم که فروش بنکدارها را ممکن، ساده و مقیاس‌پذیر می‌کند. با ایجاد دسترسی به صدها ویترین‌دار، کالاهای بنکدارها با همان اجرت تعریف‌شده به فروش می‌رسانیم.\n\nدرآمد ما از خلق ارزش و کاهش اصطکاک در فروش بدست می‌آید نه از برداشتن سهم از سوی بنکدار یا ویترین‌دار.",
+        "En": "We are not a marketplace or a shop; we are the infrastructure that makes Wholesalers' sales possible, simple, and scalable. By providing access to hundreds of Gallery Owners, we sell Wholesalers' goods at their defined labor fees.\n\nOur revenue comes from creating value and reducing friction in sales, not by taking a cut from the Wholesaler or the Gallery Owner.",
+        "Tu": "Biz bir pazar yeri veya mağaza değiliz; Toptancıların satışlarını mümkün, basit ve ölçeklenebilir kılan bir altyapıyız. Yüzlerce Galeri Sahibine erişim sağlayarak, Toptancıların ürünlerini belirlenen işçilik ücretleriyle satıyoruz.\n\nGelirimiz, Toptancıdan veya Galeri Sahibinden pay alarak değil, değer yaratarak ve satışlardaki sürtünmeyi azaltarak elde edilir."
+    },
+    "location_link": {
+        "Fa": "مشاهده موقعیت در نشان",
+        "En": "View location on map",
+        "Tu": "Konumu haritada görüntüle"
+    }
+}

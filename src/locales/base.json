@@ -1,0 +1,202 @@
+{
+"title": {
+        "Fa": "پل ارتباطی هوشمند بین بنکداران و ویترین‌داران طلا",
+        "En": "Smart bridge between wholesalers and gold Gallery Owners",
+        "Tu": "Altın toptancıları ve Galeri Sahipleri arasında kurulan akıllı köprü"
+    },
+    "description": {
+        "Fa": "تحول بازار طلا با دسترسی مستقیم، قیمت شفاف و رشد سریع کسب‌وکار",
+        "En": "Transforming the gold market with direct access, transparent pricing, and rapid business growth",
+        "Tu": "Doğrudan erişim, şeffaf fiyatlandırma ve hızlı iş büyümesi ile altın piyasasında dönüşüm"
+    },
+    "btn_1": {
+        "Fa": "بنکدار هستم",
+        "En": "I am a Wholesaler",
+        "Tu": "Toptancıyım"
+    },
+    "btn_2": {
+        "Fa": "ویترین‌دار هستم",
+        "En": "I am a Gallery Owner",
+        "Tu": "Galeri Sahibiyim"
+    },
+    "qestion": {
+        "Fa": "مزایای استفاده از زرهاب برای شما چیست؟",
+        "En": "What are the benefits of using Jewel AI for you?",
+        "Tu": "Jewel AI kullanmanın sizin için avantajları nelerdir?"
+    },
+    "province_select": {
+        "title": {
+            "Fa": "استان",
+            "En": "Province",
+            "Tu": "Eyalet/Bölge"
+        },
+        "placeholder": {
+            "Fa": "جستجو با نام استان ...",
+            "En": "Search by province name...",
+            "Tu": "Bölge adına göre ara..."
+        }
+    },
+    "city_select": {
+        "title": {
+            "Fa": "شهر",
+            "En": "City",
+            "Tu": "Şehir"
+        },
+        "placeholder": {
+            "Fa": "جستجو با نام شهر ...",
+            "En": "Search by city name...",
+            "Tu": "Şehir adına göre ara..."
+        }
+    },
+    "searchable_select": {
+        "placeholder": {
+            "Fa": "جستجو ...",
+            "En": "Search...",
+            "Tu": "Ara..."
+        },
+        "no_options_text": {
+            "Fa": "موردی برای انتخاب وجود ندارد.",
+            "En": "No options available to select.",
+            "Tu": "Seçilecek seçenek yok."
+        },
+        "loading_text": {
+            "Fa": "در حال جستجو ...",
+            "En": "Searching...",
+            "Tu": "Aranıyor..."
+        }
+    },
+    "form": {
+        "header": {
+            "Fa": "اطلاعات را وارد کنید تا تیم ما در سریع‌ترین زمان ممکن با شما تماس بگیرد.",
+            "En": "Enter your information so our team can contact you as soon as possible.",
+            "Tu": "Bilgilerinizi girin, ekibimiz sizinle En kısa sürede iletişime geçecektir."
+        },
+        "facilitatingـgoldـsales": {
+            "Fa": "تسهیل فروش طلا",
+            "En": "Facilitating gold sales",
+            "Tu": "Altın satışlarını kolaylaştırma"
+        },
+        "for_you": {
+            "Fa": "برای شما",
+            "En": "For you",
+            "Tu": "Sizin için"
+        },
+        "description": {
+            "Fa": "در کمتر از ۲۴ ساعت، به صدها ویترین‌دار عضو متصل شوید و فروش را شروع کنید.",
+            "En": "Connect to hundreds of member Gallery Owners and start selling in less than 24 hours.",
+            "Tu": "24 saatten kısa sürede yüzlerce üye Galeri Sahibine bağlanın ve satışa başlayın."
+        },
+        "members": {
+            "Fa": "بیش از ۱۵۰ ویترین‌دار فعال در سراسر کشور به شبکه فروش ما پیوسته‌اند.",
+            "En": "More than 150 active Gallery Owners across the country have joined our sales network.",
+            "Tu": "Ülke genelinde 150'den fazla aktif Galeri Sahibi satış ağımıza katıldı."
+        },
+        "fullname": {
+            "Fa": "نام و نام خانوادگی",
+            "En": "Full Name",
+            "Tu": "Ad Soyad"
+        },
+        "phone": {
+            "Fa": "شماره تماس",
+            "En": "Contact Number",
+            "Tu": "İletişim Numarası"
+        },
+        "gallery_name": {
+            "Fa": "نام فروشگاه / بنکداری",
+            "En": "Gallery / Wholesaler Name",
+            "Tu": "Galeri / Toptancı Adı"
+        },
+        "advice_req_success_notif": {
+            "Fa": "درخواست شما با موفقیت ثبت شد، منتظر تماس ما باشید.",
+            "En": "Your request has been successfully registered; please wait for our call.",
+            "Tu": "Talebiniz başarıyla kaydedildi, aramamızı bekleyin."
+        },
+        "advice_req_error_notif": {
+            "Fa": "ثبت درخواست با خطا مواجه شد. لطفاً دوباره تلاش کنید.",
+            "En": "An error occurred while registering the request. Please try again.",
+            "Tu": "Talep kaydedilirken bir hata oluştu. Lütfen tekrar deneyin."
+        },
+        "confirm_button": {
+            "Fa": "ثبت درخواست",
+            "En": "Submit Request",
+            "Tu": "Talebi Gönder"
+        }
+    },
+    "zar_hub_title": {
+        "Fa": "زرهاب",
+        "En": "Jewel AI",
+        "Tu": "Jewel AI"
+    },
+    "main_landing_subtitle": {
+        "Fa": "زیرساخت نوین برای اتصال، خرید و فروش آسان و مقیاس‌پذیر بین بنکداران و ویترین‌داران طلا.",
+        "En": "Modern infrastructure for easy, scalable connection, buying, and selling between gold Wholesalers and Gallery Owners.",
+        "Tu": "Altın Toptancıları ve Galeri Sahipleri arasında kolay, ölçeklenebilir bağlantı, alım ve satım için modern altyapı."
+    },
+    "i_am_wholesaler": {
+        "Fa": "من بنکدار هستم",
+        "En": "I am a Wholesaler",
+        "Tu": "Ben bir Toptancıyım"
+    },
+    "i_am_retailer": {
+        "Fa": "من ویترین‌دار هستم",
+        "En": "I am a Gallery Owner",
+        "Tu": "Ben bir Galeri Sahibiyim"
+    },
+    "how_it_works": {
+        "Fa": "زرهاب چگونه کار می‌کند؟",
+        "En": "How does Jewel AI work?",
+        "Tu": "Jewel AI nasıl çalışır?"
+    },
+    "image_uploader": {
+        "drop_your_image_here_or_browse": {
+            "Fa": "تصویر خود را اینجا رها یا انتخاب کنید",
+            "En": "Drop your image here or browse",
+            "Tu": "Resminizi buraya bırakın veya göz atın"
+        },
+        "supported_formats": {
+            "Fa": "پشتیبانی از: JPG، JPEG2000، PNG",
+            "En": "Supported formats: JPG, JPEG2000, PNG",
+            "Tu": "Desteklenen formatlar: JPG, JPEG2000, PNG"
+        },
+        "supported_size": {
+            "Fa": "حجم هر فایل: حداکثر ۱ مگابایت",
+            "En": "File size: Max 1 MB",
+            "Tu": "Dosya boyutu: Maks 1 MB"
+        },
+        "supported_count": {
+            "Fa": "تعداد فایل: حداکثر ۵ فایل",
+            "En": "Number of files: Max 5 files",
+            "Tu": "Dosya sayısı: Maks 5 dosya"
+        },
+        "size_limit": {
+            "Fa": "سایز فایل انتخابی حداکثر یک مگابایت باشد.",
+            "En": "Selected file size must be a maximum of 1 MB.",
+            "Tu": "Seçilen dosya boyutu maksimum 1 MB olmalıdır."
+        },
+        "https_request": {
+            "Fa": "برای نمایش زنده دوربین نیاز به HTTPS است. دوربین سیستم باز می‌شود.",
+            "En": "HTTPS is required for live camera view. System camera will open.",
+            "Tu": "Canlı kamera görünümü için HTTPS gereklidir. Sistem kamerası açılacak."
+        },
+        "camera_access": {
+            "Fa": "دسترسی دوربین ممکن نیست. دوربین سیستم باز می‌شود.",
+            "En": "Camera access not possible. System camera will open.",
+            "Tu": "Kamera erişimi mümkün değil. Sistem kamerası açılacak."
+        },
+        "camera": {
+            "Fa": "دوربین",
+            "En": "Camera",
+            "Tu": "Kamera"
+        },
+        "camera_switch": {
+            "Fa": "تغییر دوربین",
+            "En": "Switch Camera",
+            "Tu": "Kamerayı Değiştir"
+        },
+        "capture": {
+            "Fa": "گرفتن عکس",
+            "En": "Capture Photo",
+            "Tu": "Fotoğraf Çek"
+        }
+    }
+}

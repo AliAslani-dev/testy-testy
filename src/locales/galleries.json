@@ -1,0 +1,170 @@
+{
+    "zar_hub": {
+        "Fa": "ویژه ویترین‌دارها",
+        "En": "Exclusive for Gallery Owners",
+        "Tu": "Galeri Sahiplerine Özel"
+    },
+    "title": {
+        "Fa": "دسترسی سریع‌تر به کالا\nبا قیمت و شرایط بهتر",
+        "En": "Faster access to goods\nwith better prices and terms",
+        "Tu": "Daha iyi fiyat ve koşullarla\nürünlere daha hızlı erişim"
+    },
+    "title_tablet": {
+        "Fa": "دسترسی سریع‌تر به کالا، با قیمت و شرایط بهتر",
+        "En": "Faster access to goods, with better prices and terms",
+        "Tu": "Ürünlere daha hızlı erişim, daha iyi fiyat ve koşullarla"
+    },
+    "description": {
+        "Fa": "",
+        "En": "",
+        "Tu": ""
+    },
+    "signup_button": {
+        "Fa": "فعال‌سازی خرید برای گالری شما",
+        "En": "Activate purchasing for your Gallery",
+        "Tu": "Galeriniz için satın almayı etkinleştirin"
+    },
+    "support": {
+        "Fa": "تماس با پشتیبانی",
+        "En": "Contact Support",
+        "Tu": "Destek ile İletişime Geçin"
+    },
+    "features": {
+        "Fa": "ویژگی‌های زرهاب",
+        "En": "Jewel AI Features",
+        "Tu": "Jewel AI Özellikleri"
+    },
+    "statistics": {
+        "Fa": "آمار زرهاب",
+        "En": "Jewel AI Statistics",
+        "Tu": "Jewel AI İstatistikleri"
+    },
+    "faq": {
+        "Fa": "پرسش‌های متداول",
+        "En": "Frequently Asked Questions",
+        "Tu": "Sıkça Sorulan Sorular"
+    },
+    "see_less": {
+        "Fa": "موارد کمتر",
+        "En": "See Less",
+        "Tu": "Daha Az Gör"
+    },
+    "see_more": {
+        "Fa": "مشاهده موارد بیشتر",
+        "En": "See More",
+        "Tu": "Daha Fazla Gör"
+    },
+    "how_works_button": {
+        "Fa": "مشاهده نحوه کار زرهاب",
+        "En": "See how Jewel AI works",
+        "Tu": "Jewel AI nasıl çalışır?"
+    },
+    "signup_and_start": {
+        "Fa": "شروع خرید",
+        "En": "Start Buying",
+        "Tu": "Satın Almaya Başla"
+    },
+    "help_form": {
+        "Fa": "فرم درخواست برای شروع خرید",
+        "En": "Application form to start buying",
+        "Tu": "Satın almaya başlamak için başvuru formu"
+    },
+    "province_select": {
+        "title": {
+            "Fa": "استان",
+            "En": "Province",
+            "Tu": "Eyalet/Bölge"
+        },
+        "placeholder": {
+            "Fa": "جستجو با نام استان ...",
+            "En": "Search by province name...",
+            "Tu": "Bölge adına göre ara..."
+        }
+    },
+    "city_select": {
+        "title": {
+            "Fa": "شهر",
+            "En": "City",
+            "Tu": "Şehir"
+        },
+        "placeholder": {
+            "Fa": "جستجو با نام شهر ...",
+            "En": "Search by city name...",
+            "Tu": "Şehir adına göre ara..."
+        }
+    },
+    "searchable_select": {
+        "placeholder": {
+            "Fa": "جستجو ...",
+            "En": "Search...",
+            "Tu": "Ara..."
+        },
+        "no_options_text": {
+            "Fa": "موردی برای انتخاب وجود ندارد.",
+            "En": "No options available.",
+            "Tu": "Seçilecek seçenek yok."
+        },
+        "loading_text": {
+            "Fa": "در حال جستجو ...",
+            "En": "Searching...",
+            "Tu": "Aranıyor..."
+        }
+    },
+    "form": {
+        "header": {
+            "Fa": "اطلاعات را وارد کنید تا تیم ما در سریع‌ترین زمان ممکن با شما تماس بگیرد.",
+            "En": "Enter your information so our team can contact you as soon as possible.",
+            "Tu": "Bilgilerinizi girin, ekibimiz sizinle en kısa sürede iletişime geçecektir."
+        },
+        "facilitatingـgoldـsales": {
+            "Fa": "تسهیل خرید طلا",
+            "En": "Facilitating gold purchasing",
+            "Tu": "Altın satın alımını kolaylaştırma"
+        },
+        "for_you": {
+            "Fa": "برای گالری شما",
+            "En": "For your Gallery",
+            "Tu": "Galeriniz için"
+        },
+        "description": {
+            "Fa": "در کمتر از ۲۴ ساعت، به بنکداران عضو متصل شوید و خرید را شروع کنید.",
+            "En": "Connect to member Wholesalers and start buying in less than 24 hours.",
+            "Tu": "24 saatten kısa sürede üye Toptancılara bağlanın ve satın almaya başlayın."
+        },
+        "members": {
+            "Fa": "بیش از ۱۰ بنکدار به شبکه زرهاب پیوسته‌اند.",
+            "En": "More than 10 Wholesalers have joined the Jewel AI network.",
+            "Tu": "10'dan fazla Toptancı Jewel AI ağına katıldı."
+        },
+        "fullname": {
+            "Fa": "نام و نام خانوادگی",
+            "En": "Full Name",
+            "Tu": "Ad Soyad"
+        },
+        "phone": {
+            "Fa": "شماره تماس",
+            "En": "Contact Number",
+            "Tu": "İletişim Numarası"
+        },
+        "gallery_name": {
+            "Fa": "نام فروشگاه / گالری",
+            "En": "Shop / Gallery Name",
+            "Tu": "Mağaza / Galeri Adı"
+        },
+        "advice_req_success_notif": {
+            "Fa": "درخواست شما با موفقیت ثبت شد، منتظر تماس ما باشید.",
+            "En": "Your request has been successfully registered; please wait for our call.",
+            "Tu": "Talebiniz başarıyla kaydedildi, aramamızı bekleyin."
+        },
+        "advice_req_error_notif": {
+            "Fa": "ثبت درخواست با خطا مواجه شد. لطفاً دوباره تلاش کنید.",
+            "En": "An error occurred while registering the request. Please try again.",
+            "Tu": "Talep kaydedilirken bir hata oluştu. Lütfen tekrar deneyin."
+        },
+        "confirm_button": {
+            "Fa": "ثبت درخواست",
+            "En": "Submit Request",
+            "Tu": "Talebi Gönder"
+        }
+    }
+}

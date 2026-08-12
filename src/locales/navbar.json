@@ -1,0 +1,72 @@
+{
+    "main": {
+        "Fa": "صفحه اصلی",
+        "En": "Home",
+        "Tu": "Ana Sayfa"
+    },
+    "wholesalers": {
+        "Fa": "ویژه بنکدارها",
+        "En": "For Wholesalers",
+        "Tu": "Toptancılara Özel"
+    },
+    "galleries": {
+        "Fa": "ویژه ویترین‌دارها",
+        "En": "For Gallery Owners",
+        "Tu": "Galeri Sahiplerine Özel"
+    },
+    "how_works": {
+        "Fa": "نحوه کار زرهاب",
+        "En": "How Jewel AI Works",
+        "Tu": "Jewel AI Nasıl Çalışır"
+    },
+    "stores": {
+        "Fa": "بنکداری‌ها",
+        "En": "Wholesalers",
+        "Tu": "Toptancılar"
+    },
+    "contact_us": {
+        "Fa": "ارتباط با ما",
+        "En": "Contact Us",
+        "Tu": "Bize Ulaşın"
+    },
+    "login": {
+        "Fa": "ورود به پنل",
+        "En": "Panel Login",
+        "Tu": "Panele Giriş"
+    },
+    "login_desktop": {
+        "Fa": "ورود به پنل بنکداری",
+        "En": "Wholesaler Panel Login",
+        "Tu": "Toptancı Paneli Giriş"
+    },
+    "signup": {
+        "Fa": "ثبت بنکداری",
+        "En": "Wholesaler Registration",
+        "Tu": "Toptancı Kaydı"
+    },
+    "signup_desktop": {
+        "Fa": "ثبت بنکداری",
+        "En": "Wholesaler Registration",
+        "Tu": "Toptancı Kaydı"
+    },
+    "home": {
+        "Fa": "خانه",
+        "En": "Home",
+        "Tu": "Anasayfa"
+    },
+    "profile": {
+        "Fa": "ورود به پنل",
+        "En": "Panel Login",
+        "Tu": "Panele Giriş"
+    },
+    "access": {
+        "Fa": "دسترسی‌ها",
+        "En": "Quick Access",
+        "Tu": "Hızlı Erişim"
+    },
+    "register_information": {
+        "Fa": "برای ثبت بنکداری خود، فرم درخواست ثبت را تکمیل کنید تا کارشناسان پشتیبانی در کوتاه‌ترین زمان با شما تماس بگیرند.",
+        "En": "To register your wholesaling business, complete the registration form so our support specialists can contact you as soon as possible.",
+        "Tu": "Toptancılık işletmenizi kaydetmek için kayıt formunu doldurun; destek uzmanlarımız en kısa sürede sizinle iletişime geçecektir."
+    }
+}

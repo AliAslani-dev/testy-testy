@@ -1,0 +1,17 @@
+{
+    "title": {
+        "Fa": "بنکداری یافت نشد!",
+        "En": "Wholesaler not found!",
+        "Tu": "Toptancı bulunamadı!"
+    },
+    "description": {
+        "Fa": "متأسفانه صفحه‌ای با این آدرس در سیستم ثبت نشده است. ممکن است آدرس را اشتباه وارد کرده باشید یا بنکداری غیرفعال شده باشد.",
+        "En": "Unfortunately, no page with this address is registered in the system. You may have entered the address incorrectly or the wholesaler may be inactive.",
+        "Tu": "Maalesef bu adreste kayıtlı bir sayfa bulunmamaktadır. Adresi yanlış girmiş olabilirsiniz veya toptancı aktif olmayabilir."
+    },
+    "btn": {
+        "Fa": "لیست بنکداری‌ها",
+        "En": "Wholesalers list",
+        "Tu": "Toptancı listesi"
+    }
+}

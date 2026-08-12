@@ -1,0 +1,47 @@
+{
+    "desktop_title": {
+        "Fa": "از ثبت بنکداری تا شروع فروش\nدر چند قدم ساده",
+        "En": "From wholesaling registration to starting sales\nin a few simple steps",
+        "Tu": "Toptancılık kaydından satış başlangıcına kadar\nsadece birkaç basit adımda"
+    },
+    "tablet_title": {
+        "Fa": "از ثبت بنکداری تا شروع فروش\nدر چند قدم ساده",
+        "En": "From wholesaling registration to starting sales\nin a few simple steps",
+        "Tu": "Toptancılık kaydından satış başlangıcına kadar\nsadece birkaç basit adımda"
+    },
+    "badge_1": {
+        "Fa": "نحوه کار زرهاب",
+        "En": "How Jewel AI works",
+        "Tu": "Jewel AI nasıl çalışır"
+    },
+    "badge_2": {
+        "Fa": "ویژه بنکداری‌ها",
+        "En": "Exclusive for Wholesalers",
+        "Tu": "Toptancılara Özel"
+    },
+    "description": {
+        "Fa": "فرم اولیه را تکمیل کنید، محصولات را با روش ساده بارگذاری کنید، پس از تایید گالری‌ها فروش را آغاز کنید.",
+        "En": "Complete the initial form, upload products easily, and start selling once the Galleries are verified.",
+        "Tu": "Ön formu doldurun, ürünleri kolayca yükleyin ve Galeriler onaylandıktan sonra satışa başlayın."
+    },
+    "help_form": {
+        "Fa": "دریافت مشاوره برای شروع همکاری",
+        "En": "Get a consultation to start partnership",
+        "Tu": "İş birliğine başlamak için danışmanlık alın"
+    },
+    "support": {
+        "Fa": "تماس با پشتیبانی",
+        "En": "Contact Support",
+        "Tu": "Destek ile İletişime Geçin"
+    },
+    "upload": {
+        "Fa": "بارگذاری محصولات",
+        "En": "Upload Products",
+        "Tu": "Ürünleri Yükle"
+    },
+    "questions": {
+        "Fa": "سوالات متداول",
+        "En": "Frequently Asked Questions",
+        "Tu": "Sıkça Sorulan Sorular"
+    }
+}

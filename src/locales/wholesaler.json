@@ -1,0 +1,52 @@
+{
+    "management": {
+        "Fa": "مدیریت",
+        "En": "Management",
+        "Tu": "Yönetim"
+    },
+    "call_serller": {
+        "Fa": "تماس با مسئول فروش",
+        "En": "Contact Sales Manager",
+        "Tu": "Satış Temsilcisiyle İletişime Geçin"
+    },
+    "follow_for_buy": {
+        "Fa": "دنبال کردن بنکداری",
+        "En": "",
+        "Tu": ""
+    },
+    "products_vitrin": {
+        "Fa": "ویترین محصولات",
+        "En": "Products Showcase",
+        "Tu": "Ürün Vitrini"
+    },
+    "carat": {
+        "Fa": "عیار",
+        "En": "Karat",
+        "Tu": "Ayar"
+    },
+    "view_product": {
+        "Fa": "مشاهده محصول",
+        "En": "View Product",
+        "Tu": "Ürünü Görüntüle"
+    },
+    "title": {
+        "Fa": "مشاهده جزئیات و سفارش محصول",
+        "En": "View Details and Order Product",
+        "Tu": "Ürün Detaylarını Görüntüle ve Sipariş Ver"
+    },
+    "description": {
+        "Fa": "به منظور مشاهده جزئیات کامل و ثبت سفارش، لازم است در سامانه «زرپلاس»—شبکه تخصصی گالری‌های معتبر طرف قرارداد—نام‌نویسی نمایید. پس از تکمیل فرآیند عضویت که کمتر از ۵ دقیقه به طول می‌انجامد، پنل اختصاصی شما فعال شده و امکان بررسی دقیق محصولات فراهم خواهد شد.",
+        "En": "To view full details and place an order, you must register in the 'Zarplus' system—the specialized network of authorized partner galleries. Upon completing the membership process, which takes less than 5 minutes, your exclusive panel will be activated, allowing for detailed product inspection.",
+        "Tu": "Tüm detayları görüntülemek ve sipariş vermek için, yetkili partner galerilerin uzman ağı olan 'Zarplus' sistemine kayıt olmanız gerekmektedir. 5 dakikadan kısa süren üyelik sürecini tamamladıktan sonra, ürünleri detaylıca incelemenize olanak tanıyan özel paneliniz aktif hale gelecektir."
+    },
+    "features": {
+        "Fa": "زرپلاس علاوه بر ایجاد سهولت در خرید، بستری هوشمند برای رشد چشمگیر فروش گالری شماست. جهت آشنایی با خدمات، ماه نخست عضویت کاملاً رایگان بوده و هیچ هزینه‌ای دریافت نمی‌گردد.",
+        "En": "Beyond facilitating purchases, Zarplus is a smart platform for the significant growth of your gallery's sales. To experience our services, the first month of membership is completely free of charge.",
+        "Tu": "Zarplus, satın alma kolaylığı sağlamanın yanı sıra galerinizin satışlarında gözle görülür bir büyüme sağlayan akıllı bir platformdur. Hizmetlerimizi deneyimlemeniz için üyeliğin ilk ayı tamamen ücretsizdir."
+    },
+    "purchase_notif": {
+        "Fa": "به منظور مشاهده جزئیات کامل و ثبت سفارش، لازم است در صفحه‌ی ویژه‌ی ویترین‌دارها درخواست ثبت نمایید تا در کوتاه‌ترین زمان ممکن با شما تماس بگیریم.",
+        "En": "In order to view full details and place an order, you need to submit a request on the special page for gallery owners, and we will contact you as soon as possible.",
+        "Tu": "Tam detayları görmek ve sipariş vermek için, özel vitrin sahipleri sayfasında bir talep göndermeniz gerekmektedir, en kısa sürede sizinle iletişime geçeceğiz."
+    }
+}

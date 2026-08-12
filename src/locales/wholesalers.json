@@ -1,0 +1,175 @@
+{
+    "zar_hub": {
+        "Fa": "ویژه بنکدارها",
+        "En": "Exclusive for Wholesalers",
+        "Tu": "Toptancılara Özel"
+    },
+    "title": {
+        "Fa": "دسترسی به مشتریان بیشتر\nفروش بیشتر\nبدون پیچیدگی",
+        "En": "Access to more customers\nmore sales\nwithout complexity",
+        "Tu": "Daha fazla müşteriye erişim\ndaha fazla satış\nkarmaşa olmadan"
+    },
+    "title_tablet": {
+        "Fa": "دسترسی به مشتریان بیشتر، فروش بیشتر، بدون پیچیدگی",
+        "En": "Access to more customers, more sales, without complexity",
+        "Tu": "Daha fazla müşteriye erişim, daha fazla satış, karmaşa olmadan"
+    },
+    "description": {
+        "Fa": "زرهاب جایگزین ارتباطات شما نیست؛ آن را بزرگ‌تر و کارآمدتر می‌کند",
+        "En": "Jewel AI is not a replacement for your connections; it makes them larger and more efficient",
+        "Tu": "Jewel AI bağlantılarınızın yerini almaz; onları daha büyük ve daha verimli hale getirir"
+    },
+    "signup_button": {
+        "Fa": "ثبت فروشگاه شما",
+        "En": "Register your shop",
+        "Tu": "Mağazanızı kaydedin"
+    },
+    "help_button": {
+        "Fa": "دریافت مشاوره برای شروع همکاری",
+        "En": "Get a consultation to start partnership",
+        "Tu": "İş birliğine başlamak için danışmanlık alın"
+    },
+    "support": {
+        "Fa": "تماس با پشتیبانی",
+        "En": "Contact Support",
+        "Tu": "Destek ile İletişime Geçin"
+    },
+    "features": {
+        "Fa": "ویژگی‌های زرهاب",
+        "En": "Jewel AI Features",
+        "Tu": "Jewel AI Özellikleri"
+    },
+    "statistics": {
+        "Fa": "آمار زرهاب",
+        "En": "Jewel AI Statistics",
+        "Tu": "Jewel AI İstatistikleri"
+    },
+    "faq": {
+        "Fa": "پرسش‌های متداول",
+        "En": "Frequently Asked Questions",
+        "Tu": "Sıkça Sorulan Sorular"
+    },
+    "see_less": {
+        "Fa": "موارد کمتر",
+        "En": "See Less",
+        "Tu": "Daha Az Gör"
+    },
+    "see_more": {
+        "Fa": "مشاهده موارد بیشتر",
+        "En": "See More",
+        "Tu": "Daha Fazla Gör"
+    },
+    "how_works_button": {
+        "Fa": "مشاهده نحوه کار زرهاب",
+        "En": "See how Jewel AI works",
+        "Tu": "Jewel AI nasıl çalışır?"
+    },
+    "signup_and_start": {
+        "Fa": "دریافت مشاوره برای شروع همکاری",
+        "En": "Get a consultation to start partnership",
+        "Tu": "İş birliğine başlamak için danışmanlık alın"
+    },
+    "help_form": {
+        "Fa": "فرم درخواست مشاوره برای شروع همکاری",
+        "En": "Partnership consultation request form",
+        "Tu": "İş birliği danışmanlık talep formu"
+    },
+    "province_select": {
+        "title": {
+            "Fa": "استان",
+            "En": "Province",
+            "Tu": "Eyalet/Bölge"
+        },
+        "placeholder": {
+            "Fa": "جستجو با نام استان ...",
+            "En": "Search by province name...",
+            "Tu": "Bölge adına göre ara..."
+        }
+    },
+    "city_select": {
+        "title": {
+            "Fa": "شهر",
+            "En": "City",
+            "Tu": "Şehir"
+        },
+        "placeholder": {
+            "Fa": "جستجو با نام شهر ...",
+            "En": "Search by city name...",
+            "Tu": "Şehir adına göre ara..."
+        }
+    },
+    "searchable_select": {
+        "placeholder": {
+            "Fa": "جستجو ...",
+            "En": "Search...",
+            "Tu": "Ara..."
+        },
+        "no_options_text": {
+            "Fa": "موردی برای انتخاب وجود ندارد.",
+            "En": "No options available.",
+            "Tu": "Seçilecek seçenek yok."
+        },
+        "loading_text": {
+            "Fa": "در حال جستجو ...",
+            "En": "Searching...",
+            "Tu": "Aranıyor..."
+        }
+    },
+    "form": {
+        "header": {
+            "Fa": "اطلاعات را وارد کنید تا تیم ما در سریع‌ترین زمان ممکن با شما تماس بگیرد.",
+            "En": "Enter your information so our team can contact you as soon as possible.",
+            "Tu": "Bilgilerinizi girin, ekibimiz sizinle en kısa sürede iletişime geçecektir."
+        },
+        "facilitatingـgoldـsales": {
+            "Fa": "تسهیل فروش طلا",
+            "En": "Facilitating gold sales",
+            "Tu": "Altın satışlarını kolaylaştırma"
+        },
+        "for_you": {
+            "Fa": "برای بنکداری شما",
+            "En": "For your wholesaling business",
+            "Tu": "Toptancılık işletmeniz için"
+        },
+        "description": {
+            "Fa": "در کمتر از ۲۴ ساعت، به صدها ویترین‌دار عضو متصل شوید و فروش را شروع کنید.",
+            "En": "Connect to hundreds of member Gallery Owners and start selling in less than 24 hours.",
+            "Tu": "24 saatten kısa sürede yüzlerce üye Galeri Sahibine bağlanın ve satışa başlayın."
+        },
+        "members": {
+            "Fa": "بیش از ۱۷۰ ویترین‌دار فعال در سراسر کشور به شبکه فروش ما پیوسته‌اند.",
+            "En": "More than 170 active Gallery Owners across the country have joined our sales network.",
+            "Tu": "Ülke genelinde 170'den fazla aktif Galeri Sahibi satış ağımıza katıldı."
+        },
+        "fullname": {
+            "Fa": "نام و نام خانوادگی",
+            "En": "Full Name",
+            "Tu": "Ad Soyad"
+        },
+        "phone": {
+            "Fa": "شماره تماس",
+            "En": "Contact Number",
+            "Tu": "İletişim Numarası"
+        },
+        "gallery_name": {
+            "Fa": "نام فروشگاه / بنکداری",
+            "En": "Gallery / Wholesaler Name",
+            "Tu": "Galeri / Toptancı Adı"
+        },
+        "advice_req_success_notif": {
+            "Fa": "درخواست شما با موفقیت ثبت شد، منتظر تماس ما باشید.",
+            "En": "Your request has been successfully registered; please wait for our call.",
+            "Tu": "Talebiniz başarıyla kaydedildi, aramamızı bekleyin."
+        },
+        "advice_req_error_notif": {
+            "Fa": "ثبت درخواست با خطا مواجه شد. لطفاً دوباره تلاش کنید.",
+            "En": "An error occurred while registering the request. Please try again.",
+            "Tu": "Talep kaydedilirken bir hata oluştu. Lütfen tekrar deneyin."
+        },
+        "confirm_button": {
+            "Fa": "ثبت درخواست",
+            "En": "Submit Request",
+            "Tu": "Talebi Gönder"
+        }
+    }
+}
