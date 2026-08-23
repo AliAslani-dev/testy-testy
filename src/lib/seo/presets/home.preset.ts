@@ -4,7 +4,7 @@ export const homePreset: SeoPagePreset = {
   title: 'زرهاب | پل ارتباطی هوشمند بین بنکداران و ویترین‌داران طلا',
   description: 'زرهاب، پل ارتباطی هوشمند بین بنکداران و ویترین‌داران طلا',
   path: '/',
-  type: 'website',
+  type: 'home',
   category: 'bankdari',
   image: '/images/ZarHubShowcase.jpg',
   imageAlt: 'ZarHub - بازار آنلاین طلا و جواهرات ایران',

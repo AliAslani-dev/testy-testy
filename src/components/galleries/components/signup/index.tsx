@@ -3,7 +3,7 @@
 import useText from '@/hooks/useText';
 import { MOBILE_RE, NAME_RE } from '@/constants';
 import { persianToEnglishNumber } from '@/utils';
-import { galleriesSignupFeatures } from '../../data';
+import { galleriesSignupFeatures } from '../../../landing/galleries/data';
 import { galleryAdviceRequest } from '@/api/public/service';
 import { CitySelect, ProvinceSelect } from './select';
 import { CityDTO, ProvinceDTO } from '@/api/public/dto';

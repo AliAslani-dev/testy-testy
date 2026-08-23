@@ -1,40 +1,24 @@
-import { NextResponse } from 'next/server';
+import { getStaticPages } from '@/lib/seo/sitemap/utils/static-pages';
+import { getAllDynamicPages } from '@/lib/seo/sitemap/utils/dynamic-pages';
+import { buildUrlTag, buildSitemapXml, logSitemapInfo } from '@/lib/seo/sitemap/utils/helpers';
 
-export const revalidate = 86400;
+export const revalidate = 3600;
 
 export async function GET() {
-  const baseUrl = 'https://zarhub.net';
-  const now = new Date().toISOString().split('T')[0];
+  const staticPages = getStaticPages();
+  const dynamicPages = await getAllDynamicPages();
 
-  const pages = [
-    { loc: '/', changefreq: 'daily', priority: '1.0' },
-    { loc: '/galleries', changefreq: 'daily', priority: '0.9' },
-    { loc: '/wholesalers', changefreq: 'daily', priority: '0.9' },
-    { loc: '/stores', changefreq: 'weekly', priority: '0.85' },
-    { loc: '/how', changefreq: 'monthly', priority: '0.7' },
-  ];
+  logSitemapInfo(staticPages.length, dynamicPages.length);
 
-  const urls = pages
-    .map(
-      (page) => `    <url>
-      <loc>${baseUrl}${page.loc}</loc>
-      <lastmod>${now}</lastmod>
-      <changefreq>${page.changefreq}</changefreq>
-      <priority>${page.priority}</priority>
-    </url>`,
-    )
-    .join('\n');
+  const allPages = [...staticPages, ...dynamicPages];
+  const urls = allPages.map(buildUrlTag).join('\n');
+  const sitemapXml = buildSitemapXml(urls);
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls}
-</urlset>`;
-
-  return new NextResponse(xml, {
+  return new Response(sitemapXml, {
     headers: {
       'Content-Type': 'application/xml',
-      'Cache-Control': 'no-cache, no-store, must-revalidate',
+      'Cache-Control': 'public, max-age=3600, s-maxage=3600',
+      'X-Content-Type-Options': 'nosniff',
     },
   });
 }

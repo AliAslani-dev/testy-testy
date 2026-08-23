@@ -18,7 +18,7 @@ export const wholesalersPreset: SeoPagePreset = {
     'قیمت عمده طلا',
     'معاملات عمده',
   ],
-  canonicalUrl: 'https://zarhub.com/wholesalers',
+  canonicalUrl: null,
   breadcrumb: [
     { name: 'خانه', url: '/' },
     { name: 'بنکداری‌ها', url: '/wholesalers' },

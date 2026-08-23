@@ -5,7 +5,7 @@ import useText from '@/hooks/useText';
 import { getStatistics } from '@/api/public/service';
 import { Box, Skeleton, Typography } from '@mui/material';
 import { FunctionComponent, useEffect, useMemo, useState } from 'react';
-import { GalleriesStatisticItem, galleriesStatisticItems } from '../../data';
+import { GalleriesStatisticItem, galleriesStatisticItems } from '../../../landing/galleries/data';
 import { useLang } from '@/hooks/LanContext';
 
 export interface StatisticsDTO {

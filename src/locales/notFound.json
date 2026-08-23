@@ -1,17 +1,34 @@
 {
-    "title": {
+    "stores_title": {
         "Fa": "بنکداری یافت نشد!",
         "En": "Wholesaler not found!",
         "Tu": "Toptancı bulunamadı!"
     },
-    "description": {
+    "stores_description": {
         "Fa": "متأسفانه صفحه‌ای با این آدرس در سیستم ثبت نشده است. ممکن است آدرس را اشتباه وارد کرده باشید یا بنکداری غیرفعال شده باشد.",
         "En": "Unfortunately, no page with this address is registered in the system. You may have entered the address incorrectly or the wholesaler may be inactive.",
         "Tu": "Maalesef bu adreste kayıtlı bir sayfa bulunmamaktadır. Adresi yanlış girmiş olabilirsiniz veya toptancı aktif olmayabilir."
     },
-    "btn": {
+    "stores_btn": {
         "Fa": "لیست بنکداری‌ها",
         "En": "Wholesalers list",
         "Tu": "Toptancı listesi"
+    },
+
+    
+    "global_title": {
+        "Fa": "صفحه مورد نظر یافت نشد!",
+        "En": "Page not found!",
+        "Tu": "Sayfa bulunamadı!"
+    },
+    "global_description": {
+        "Fa": "متأسفانه صفحه‌ای که به دنبال آن هستید وجود ندارد یا حذف شده است.",
+        "En": "Sorry, the page you are looking for does not exist or has been removed.",
+        "Tu": "Üzgünüz, aradığınız sayfa mevcut değil veya kaldırılmış."
+    },
+    "global_btn": {
+        "Fa": "بازگشت به خانه",
+        "En": "Back to home",
+        "Tu": "Ana sayfaya dön"
     }
 }

@@ -2,7 +2,7 @@ import { SeoPagePreset } from './types';
 
 export const galleriesPreset: SeoPagePreset = {
   title: 'زرهاب ویژه ویترین‌دارهای طلا',
-  description: 'زیرساخت خرید طلا برای طلافروشی‌هااز بنکداری‌ها',
+  description: 'زیرساخت خرید طلا برای طلافروشی‌ها از بنکداری‌ها',
   path: '/galleries',
   type: 'webpage',
   category: 'bankdari',
@@ -18,7 +18,7 @@ export const galleriesPreset: SeoPagePreset = {
     'بهترین گالری‌های طلا',
     'خرید امن طلا',
   ],
-  canonicalUrl: 'https://zarhub.com/galleries',
+  canonicalUrl: null,
   breadcrumb: [
     { name: 'خانه', url: '/' },
     { name: 'ویترین‌دارها', url: '/galleries' },

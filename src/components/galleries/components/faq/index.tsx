@@ -1,6 +1,6 @@
 'use client';
 
-import { faqList } from '../../data';
+import { faqList } from '../../../landing/galleries/data';
 import useText from '@/hooks/useText';
 import { FunctionComponent, useState } from 'react';
 import AltArrowDownIcon from '@/components/shared/icon/AltArrowDownIcon';

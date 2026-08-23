@@ -10,6 +10,8 @@ import {
   getFrameCaratsDTO,
   getFrameGenderCategoriesDTO,
   getFrameCategoriesDTO,
+  getAvailableCategoriesDTO,
+  getTagsDTO,
 } from './dto';
 
 export const getProviders = async () => {
@@ -290,4 +292,49 @@ export const completeInformationCall = async (
   }
 
   return userApi.completeInformationAPI(fd).then((response) => response.data ?? response);
+};
+
+export const getAvailableCategories = async () => {
+  try {
+    const response = await userApi.getAvailableCategoriesAPI();
+
+    if (response && response.status === 200) {
+      return getAvailableCategoriesDTO(response.data);
+    }
+
+    return getAvailableCategoriesDTO([]);
+  } catch (err) {
+    console.error('Getting available categories failed.', err);
+    return getAvailableCategoriesDTO([]);
+  }
+};
+
+export const getTags = async (categoryId: number) => {
+  try {
+    const response = await userApi.getTagsAPI(categoryId);
+
+    if (response && response.status === 200) {
+      return getTagsDTO(response.data);
+    }
+
+    return getTagsDTO([]);
+  } catch (err) {
+    console.error('Getting tags failed.', err);
+    return getTagsDTO([]);
+  }
+};
+
+export const getLatestTags = async (limit: number) => {
+  try {
+    const response = await userApi.getLatestTagsAPI(limit);
+
+    if (response && response.status === 200) {
+      return getTagsDTO(response.data);
+    }
+
+    return getTagsDTO([]);
+  } catch (err) {
+    console.error('Getting latest tags failed.', err);
+    return getTagsDTO([]);
+  }
 };

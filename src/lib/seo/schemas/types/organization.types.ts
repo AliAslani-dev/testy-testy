@@ -1,4 +1,3 @@
-
 export interface OrganizationAddress {
   country: string;
   locality: string;
@@ -35,7 +34,7 @@ export interface OrganizationSchema {
   logo: string;
   description: string;
   foundingDate: string;
-  founder: {
+  founder?: {
     '@type': string;
     name: string;
   };
@@ -46,13 +45,13 @@ export interface OrganizationSchema {
     streetAddress: string;
     postalCode: string;
   };
-  contactPoint: {
+  contactPoint?: {
     '@type': string;
     telephone: string;
     email: string;
     contactType: string;
     availableLanguage: string[];
   };
-  sameAs: string[];
+  sameAs?: string[];
   awards: string[];
 }

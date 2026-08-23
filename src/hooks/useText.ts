@@ -9,6 +9,7 @@ import register from '../locales/register.json';
 import shops from '../locales/shops.json';
 import wholesaler from '../locales/wholesaler.json';
 import zarplusRegister from '../locales/zarplusRegister.json';
+import tags from '../locales/tags.json';
 
 const locales = {
   base,
@@ -22,6 +23,7 @@ const locales = {
   shops,
   wholesaler,
   zarplusRegister,
+  tags,
 };
 
 interface UseTextReturn {

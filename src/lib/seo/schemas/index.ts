@@ -3,6 +3,7 @@ export { generateFAQSchema } from './faq.schema';
 export { generateOrganizationSchema } from './organization.schema';
 export { generateWebPageSchema } from './webpage.schema';
 export { generateWebsiteSchema } from './website.schema';
+export { generateStoreSchema } from './store.schema';
 
 /**
  * انواع صفحات قابل پشتیبانی

@@ -3,7 +3,7 @@ import { FunctionComponent } from 'react';
 import { Box, Divider, Typography } from '@mui/material';
 import { WholesalersFeature, wholesalersFeaturesList1, wholesalersFeaturesList2 } from '../../data';
 import { useLang } from '@/hooks/LanContext';
-
+import { getServerText } from '@/lib/i18n/getServerText';
 const rowItemsCreator = (items: WholesalersFeature[]) => {
   return (
     <Box
@@ -92,8 +92,7 @@ const rowItemsCreator = (items: WholesalersFeature[]) => {
 };
 
 const wholesalersFeatures: FunctionComponent = () => {
-  const { lang } = useLang();
-  const { t } = useText('wholesalers', lang);
+  const { t } = getServerText('wholesalers');
 
   return (
     <Box

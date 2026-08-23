@@ -1,7 +1,12 @@
+'use client';
 import useText from '@/hooks/useText';
 import { FunctionComponent } from 'react';
 import { Box, Divider, Typography } from '@mui/material';
-import { GalleriesFeature, galleriesFeaturesList1, galleriesFeaturesList2 } from '../../data';
+import {
+  GalleriesFeature,
+  galleriesFeaturesList1,
+  galleriesFeaturesList2,
+} from '../../../landing/galleries/data';
 import { useLang } from '@/hooks/LanContext';
 
 const rowItemsCreator = (items: GalleriesFeature[]) => {

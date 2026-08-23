@@ -27,6 +27,14 @@ export const footerAccessItems: FooterAccessItem[] = [
   },
   {
     title: {
+      fa: 'کالکشن‌ها',
+      en: 'Collections',
+      tu: 'Koleksiyonlar',
+    },
+    link: '/tags',
+  },
+  {
+    title: {
       fa: 'ویژه بنکدارها',
       en: 'For Wholesalers',
       tu: 'Toptancılara Özel',

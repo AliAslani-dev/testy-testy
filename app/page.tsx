@@ -1,8 +1,9 @@
-import type { Metadata } from 'next';
-import MainLandingClient from '@/components/landing/MainLandingClient';
+
+
 import { JsonLd } from '@/components/seo/json-ld';
 import { getPagePreset } from '@/lib/seo/presets';
 import { SEOBuilder } from '@/lib/seo/builder';
+import MainPage from '@/components/landing/main/MainPage';
 const preset = getPagePreset('home');
 const seoData = {
   ...preset,
@@ -13,7 +14,7 @@ export const metadata = builder.buildMetadata();
 export default function Page() {
   return (
     <>
-      <MainLandingClient />
+      <MainPage />
       <JsonLd seoData={seoData} />
     </>
   );

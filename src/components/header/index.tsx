@@ -192,6 +192,12 @@ const Header: React.FC = () => {
                   </ListItem>
                 </Link>
 
+                <Link href="/tags" passHref legacyBehavior>
+                  <ListItem component="a" sx={itemSx} onClick={() => setOpen(false)}>
+                    <ListItemText primary={t('tags')} sx={{ textAlign: 'right' }} />
+                  </ListItem>
+                </Link>
+
                 <Link href="/wholesalers" passHref legacyBehavior>
                   <ListItem component="a" sx={itemSx} onClick={() => setOpen(false)}>
                     <ListItemText primary={t('wholesalers')} sx={{ textAlign: 'right' }} />
@@ -231,7 +237,7 @@ const Header: React.FC = () => {
               display: 'flex',
               justifyContent: 'space-between',
               padding: '0',
-              width: '1100px',
+              width: '1200px',
               borderBottom: '1px solid rgb(177, 177, 177)',
             }}
           >
@@ -288,6 +294,26 @@ const Header: React.FC = () => {
                   }}
                 >
                   {t('stores')}
+                </Typography>
+              </Link>
+
+              <Link
+                href="/tags"
+                style={{ textDecoration: 'none', color: 'inherit', marginInline: '16px' }}
+              >
+                <Typography
+                  component="span"
+                  fontFamily="IranYekan"
+                  variant="body1"
+                  sx={{
+                    transition: 'color 0.3s ease',
+                    cursor: 'pointer',
+                    '&:hover': {
+                      color: MAIN_COLOR,
+                    },
+                  }}
+                >
+                  {t('tags')}
                 </Typography>
               </Link>
 
@@ -352,7 +378,7 @@ const Header: React.FC = () => {
               </Link>
             </Box>
 
-            <Box sx={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <Box sx={{ display: 'flex', alignItems: 'center', gap: '2px' }}>
               <Button
                 component="a"
                 href="https://admin.zarhub.net"

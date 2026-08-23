@@ -33,6 +33,9 @@
             box-shadow: 0 20px 60px rgba(0,0,0,0.08), 0 8px 20px rgba(0,0,0,0.04);
             border: 1px solid rgba(212, 175, 55, 0.15);
             position: relative;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
           }
           
           .container::before {
@@ -54,6 +57,7 @@
             padding-bottom: 20px;
             margin-bottom: 28px;
             gap: 8px;
+            flex-shrink: 0;
           }
           
           .logo-section {
@@ -100,6 +104,7 @@
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
             gap: 12px;
             margin-bottom: 30px;
+            flex-shrink: 0;
           }
           
           .stat-card {
@@ -133,6 +138,28 @@
             flex-direction: column;
             gap: 6px;
             margin-bottom: 10px;
+            overflow-y: auto;
+            max-height: 420px;
+            padding-right: 4px;
+            flex: 1;
+          }
+          
+          .url-list::-webkit-scrollbar {
+            width: 6px;
+          }
+          
+          .url-list::-webkit-scrollbar-track {
+            background: #f0ebe3;
+            border-radius: 10px;
+          }
+          
+          .url-list::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 10px;
+          }
+          
+          .url-list::-webkit-scrollbar-thumb:hover {
+            background: #b8943c;
           }
           
           .url-item {
@@ -212,6 +239,7 @@
             align-items: center;
             flex-wrap: wrap;
             gap: 12px;
+            flex-shrink: 0;
           }
           
           .footer .copyright {

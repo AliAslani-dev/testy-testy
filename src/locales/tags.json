@@ -1,0 +1,162 @@
+{
+    "page_aria_label": {
+      "Fa": "صفحه تگ‌ها",
+      "En": "Tags page",
+      "Tu": "Etiketler sayfası"
+    },
+    "category_page_aria_label": {
+      "Fa": "تگ‌های دسته‌بندی",
+      "En": "Category tags",
+      "Tu": "Kategori etiketleri"
+    },
+    "title": {
+      "Fa": "کالکشن‌ها",
+      "En": "Collections",
+      "Tu": "Koleksiyonlar"
+    },
+    "description": {
+      "Fa": "بسته‌های آماده سودده: ته‌بار، ترکیبی، مناسبتی و آنلاین",
+      "En": "Ready-to-sell profitable bundles: clearance, mixed, seasonal, and online",
+      "Tu": "Satışa hazır kârlı paketler: stok sonu, karma, özel gün ve online"
+    },
+    "categories_aria_label": {
+      "Fa": "دسته‌بندی محصولات",
+      "En": "Product categories",
+      "Tu": "Ürün kategorileri"
+    },
+    "categories_title": {
+      "Fa": "دسته‌بندی کالکشن‌ها",
+      "En": "Collection Categories",
+      "Tu": "Koleksiyon Kategorileri"
+    },
+    "latest_tags_title": {
+      "Fa": "جدیدترین کالکشن‌ها",
+      "En": "Latest Collections",
+      "Tu": "En Yeni Koleksiyonlar"
+    },
+    "latest_tags_description": {
+      "Fa": "جدیدترین مجموعه‌های اضافه‌شده را مشاهده کنید",
+      "En": "Discover the latest collections added to the platform",
+      "Tu": "Platforma eklenen en yeni koleksiyonları keşfedin"
+    },
+    "category_tags_title": {
+      "Fa": "تگ‌های دسته‌بندی",
+      "En": "Category Tags",
+      "Tu": "Kategori Etiketleri"
+    },
+    "category_tags_description": {
+      "Fa": "مجموعه‌های موجود در این دسته‌بندی را بررسی کنید",
+      "En": "Explore the collections available in this category",
+      "Tu": "Bu kategoride bulunan koleksiyonları keşfedin"
+    },
+    "back_to_tags": {
+      "Fa": "بازگشت به تگ‌ها",
+      "En": "Back to tags",
+      "Tu": "Etiketlere dön"
+    },
+    "no_tags": {
+      "Fa": "در حال حاضر کالکشنی جهت نمایش وجود ندارد",
+      "En": "There are currently no collections to display",
+      "Tu": "Şu anda görüntülenecek koleksiyon bulunmuyor"
+    },
+    "no_category_tags": {
+      "Fa": "در این دسته‌بندی تگی برای نمایش وجود ندارد",
+      "En": "There are no tags available in this category",
+      "Tu": "Bu kategoride görüntülenecek etiket bulunmuyor"
+    },
+    "no_banner": {
+      "Fa": "بنری برای این مجموعه ثبت نشده است",
+      "En": "No banner is available for this collection",
+      "Tu": "Bu koleksiyon için banner bulunmuyor"
+    },
+    "banner_alt": {
+      "Fa": "بنر شماره {{index}}",
+      "En": "Banner {{index}}",
+      "Tu": "Banner {{index}}"
+    },
+    "previous_slide": {
+      "Fa": "اسلاید قبلی",
+      "En": "Previous slide",
+      "Tu": "Önceki slayt"
+    },
+    "next_slide": {
+      "Fa": "اسلاید بعدی",
+      "En": "Next slide",
+      "Tu": "Sonraki slayt"
+    },
+    "tag_products_count": {
+      "Fa": "{{count}} قاب در این مجموعه",
+      "En": "{{count}} frames in this collection",
+      "Tu": "Bu koleksiyonda {{count}} ürün"
+    },
+    "carat": {
+      "Fa": "عیار",
+      "En": "Carat",
+      "Tu": "Ayar"
+    },
+    "view_product": {
+      "Fa": "مشاهده محصول",
+      "En": "View Product",
+      "Tu": "Ürünü Görüntüle"
+    },
+    "close_dialog": {
+      "Fa": "بستن",
+      "En": "Close",
+      "Tu": "Kapat"
+    },
+    "zarplus": {
+      "Fa": "زرپلاس",
+      "En": "Zarplus",
+      "Tu": "Zarplus"
+    },
+    "order_dialog_title": {
+      "Fa": "ارتباط با بنکدار و یک فرصت طلایی!",
+      "En": "Connect with the wholesaler and discover a golden opportunity!",
+      "Tu": "Toptancı ile iletişime geçin ve altın bir fırsatı keşfedin!"
+    },
+    "order_dialog_intro_1": {
+      "Fa": "برای مشاهده جزئیات کالاهای این بنکدار (شامل اجرت) و ثبت درخواست، نیاز است پنل",
+      "En": "To view this wholesaler's product details, including workmanship fees, and submit a request, you need to activate your",
+      "Tu": "Bu toptancının ürün detaylarını, işçilik ücretleri dahil, görüntülemek ve talep oluşturmak için"
+    },
+    "order_dialog_intro_2": {
+      "Fa": "خود را فعال کنید. با پیوستن به زرپلاس، علاوه بر دسترسی کامل به شبکه بنکداران، فروشگاه شما به زیرساخت قدرتمند فروش اقساطی طلا نیز مجهز می‌شود:",
+      "En": "panel. By joining Zarplus, in addition to full access to the wholesaler network, your store will also gain access to a powerful infrastructure for installment gold sales:",
+      "Tu": "panelinizi etkinleştirmeniz gerekir. Zarplus'a katılarak toptancı ağına tam erişimin yanı sıra mağazanız güçlü bir taksitli altın satış altyapısına da sahip olur:"
+    },
+    "order_feature_1": {
+      "Fa": "تسویه آنی و طلایی در فروش اقساطی به مشتری",
+      "En": "Instant settlement for installment sales to customers",
+      "Tu": "Müşterilere taksitli satışlarda anında ödeme"
+    },
+    "order_feature_2": {
+      "Fa": "اتصال همزمان به اسنپ‌پی و دیجی‌پی فقط با یک قرارداد",
+      "En": "Connect to SnappPay and DigiPay simultaneously with a single contract",
+      "Tu": "Tek bir sözleşmeyle SnappPay ve DigiPay'e aynı anda bağlanın"
+    },
+    "order_feature_3": {
+      "Fa": "حذف کامل ریسک عدم پرداخت مشتری و درگیری‌های مالیاتی",
+      "En": "Eliminate customer non-payment risk and related tax complications",
+      "Tu": "Müşteri ödeme riskini ve ilgili vergi sorunlarını ortadan kaldırın"
+    },
+    "order_free_month_title": {
+      "Fa": "ماه اول کاملا رایگان!",
+      "En": "The first month is completely free!",
+      "Tu": "İlk ay tamamen ücretsiz!"
+    },
+    "order_free_month_description": {
+      "Fa": "جهت بررسی و کسب تجربه، ماه اول استفاده از زرپلاس هیچ هزینه‌ای ندارد.",
+      "En": "To evaluate the service and gain experience, your first month of Zarplus is completely free.",
+      "Tu": "Hizmeti deneyimlemek ve değerlendirmek için Zarplus'ın ilk ayı tamamen ücretsizdir."
+    },
+    "zarplus_register": {
+      "Fa": "ثبت‌نام در زرپلاس",
+      "En": "Register with Zarplus",
+      "Tu": "Zarplus'a Kayıt Ol"
+    },
+    "zarplus_member": {
+      "Fa": "عضو زرپلاس هستم",
+      "En": "I am already a Zarplus member",
+      "Tu": "Zaten Zarplus üyesiyim"
+    }
+  }

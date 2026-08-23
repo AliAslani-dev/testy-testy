@@ -2,7 +2,7 @@ import { SeoPagePreset } from './types';
 
 export const storesPreset: SeoPagePreset = {
   title: 'بنکداری‌های طلا | زرهاب',
-  description:'لیست بنکداری‌های طلا عضو زرهاب', 
+  description: 'لیست بنکداری‌های طلا عضو زرهاب',
   path: '/stores',
   type: 'webpage',
   category: 'bankdari',
@@ -18,7 +18,7 @@ export const storesPreset: SeoPagePreset = {
     'معاملات عمده طلا',
     'قیمت عمده طلا',
   ],
-  canonicalUrl: 'https://zarhub.com/stores',
+  canonicalUrl: null,
   breadcrumb: [
     { name: 'خانه', url: '/' },
     { name: 'ویژه بنکدارها', url: '/stores' },

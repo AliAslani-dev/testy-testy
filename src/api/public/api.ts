@@ -127,6 +127,18 @@ const completeInformationAPI = (fd: FormData) => {
   });
 };
 
+const getAvailableCategoriesAPI = () => {
+  return axiosPublic.get(`/api/public/available_categories`);
+};
+
+const getTagsAPI = (category_id: number) => {
+  return axiosPublic.get(`/api/public/tags/${category_id}`);
+};
+
+const getLatestTagsAPI = (limit: number) => {
+  return axiosPublic.get(`/api/public/latest_tags`, { params: { limit } });
+};
+
 export {
   getProvidersAPI,
   getProviderFramesAPI,
@@ -144,4 +156,7 @@ export {
   signContractAPI,
   setDomainAPI,
   completeInformationAPI,
+  getTagsAPI,
+  getLatestTagsAPI,
+  getAvailableCategoriesAPI,
 };

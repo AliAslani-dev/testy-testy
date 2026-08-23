@@ -18,7 +18,7 @@ export const howPreset: SeoPagePreset = {
     'فروش طلا در ZarHub',
     'راهنمای معاملات طلا',
   ],
-  canonicalUrl: 'https://zarhub.com/how',
+  canonicalUrl: null,
   breadcrumb: [
     { name: 'خانه', url: '/' },
     { name: 'نحوه کار ZarHub', url: '/how' },
